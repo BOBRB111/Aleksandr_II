@@ -191,3 +191,7 @@ if sound_hit:
 
 # Устанавливаем громкость фоновой музыки
 pygame.mixer.music.set_volume(0.3)  # 30% громкости
+
+
+
+
